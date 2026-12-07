@@ -1,19 +1,17 @@
-# Afterglow Field Notes
+# The night the ring found a heartbeat
 
-**The music plays. The ring has a pulse.**
+*An Afterglow dev diary · December 7, 2026*
 
-Afterglow is a native C++20 Windows visualizer. It listens to the default multimedia output through WASAPI loopback, not the microphone. The pink rim gives the bass some weight, and the gold wedges show where the frequencies are.
+It started with Overmono playing through the TV and a simple question: could we build our own visualizer? Not another stack of bars. A ring that looked as if it was listening.
 
-## What you’re looking at
+First we gave it ears. Afterglow tapped the same digital mix Windows was sending to the speakers. No microphone, no special playlist. A small C++ program turned that signal into 48 bands and painted gold rays around a pink rim. Seeing the first ring answer a bass note was enough to keep us there.
 
-- **48 gold wedges:** one per logarithmically spaced frequency band. The label is a rounded band center, not an exact tone detector.
-- **Pink rim:** bass makes it swell and rebound. Strong sustained bass builds a larger wobble with diminishing gains. Near-peak wedges can stretch the rim into a slight oval.
-- **Purple-gray labels:** each label moves separately from the pink rim. One label also tugs its neighbors: a 1 px move contributes 0.75 px one step away, about 0.56 px two steps away, then tapers. The circle wraps, so 48 Hz and 15 kHz can tug on each other without sharing audio energy.
+Then we started looking closer. The rays grew broad at the base and tapered to smooth tips. Quiet bands had a soft crown; strong ones sharpened. The pink rim got a little give. One bass hit made it rebound like a woofer, and a long one made the wobble grow, then settle into a ceiling. A wedge at its peak could tug the whole circle into a slight oval.
 
-## Read or build it
+The last detail was easy to miss from the couch. The frequency labels had their own motion, but they still felt separate. At the seam, **48 Hz** and **15 kHz** are miles apart in pitch and right beside each other on the screen. Why did one look nailed down when the other moved? We let each label pass part of its motion to the next. One pixel became 0.75, then about 0.56. The tug carried around the seam without making the neighboring wedge light up.
 
-Start with the [README](https://github.com/tejas-adg/Afterglow#readme-ov-file) for build commands, then follow the reading map at the top of [main.cpp](https://github.com/tejas-adg/Afterglow/blob/main/main.cpp). Read [spectrum.h](https://github.com/tejas-adg/Afterglow/blob/main/spectrum.h) for the FFT and band edges, then [ring_motion.h](https://github.com/tejas-adg/Afterglow/blob/main/ring_motion.h) for the envelopes and rebound.
+That was the first major checkpoint. It looked like a heartbeat: not because we drew one, but because a tiny motion had a consequence somewhere else. It was the first little piece of the kind of worlds we want to make in *Somewhere in Motion* and *Project: No Recourse*.
 
-## Release status
+**Next:** [After the heartbeat](After-the-heartbeat) records the small refinements and the checklist before anyone downloads a Windows build.
 
-**v0.0.9 is source-only.** There is no signed Windows installer or executable download yet. Before distributing an executable, we’ll sign and timestamp the Release build, verify its signature, and test it with Smart App Control enabled.
+[Build from source](https://github.com/tejas-adg/Afterglow#readme-ov-file)
