@@ -10,7 +10,7 @@ Then we started looking closer. The rays grew broad at the base and tapered to s
 
 The last detail was easy to miss from the couch. The frequency labels had their own motion, but they still felt separate. At the seam, **48 Hz** and **15 kHz** are miles apart in pitch and right beside each other on the screen. Why did one look nailed down when the other moved? We let each label pass part of its motion to the next. One pixel became 0.75, then about 0.56. The tug carried around the seam without making the neighboring wedge light up.
 
-That was the first major checkpoint. It looked like a heartbeat: not because we drew one, but because a tiny motion had a consequence somewhere else. It was the first little piece of the kind of worlds we want to make in *Somewhere in Motion* and *Project: No Recourse*.
+That was the first major checkpoint. It looked like a heartbeat: not because we drew one, but because a tiny motion had a consequence somewhere else. It was the first little piece of the kind of worlds we want to make.
 
 **Next:** [After the heartbeat](After-the-heartbeat) records the small refinements and the checklist before anyone downloads a Windows build.
 
