@@ -36,3 +36,13 @@ A steady line over Hertz now displays the title the active media player publishe
 ![Detail of the live media title above the Hertz legend](https://github.com/user-attachments/assets/c8f0aaf1-22a5-443f-a03c-67222e437faf)
 
 *Both frames are from the running Windows preview, with local details masked. These are main-branch changes, not a new release.*
+
+
+## Curved wedge roots
+
+Each wedge meets the outer edge of the solid pink stroke. The renderer samples the moving ellipse at both ends of the base and at its middle, then fits a quadratic curve through all three points. The base occupies 80% of its angular lane. Even at the seam between the highest and lowest bands, neighboring wedges have room to rise together.
+
+![Live detail showing the pink rim meeting curved wedge bases with open gaps between bands](https://raw.githubusercontent.com/wiki/tejas-adg/Afterglow/curved-wedge-roots.png)
+
+The image is a 430 × 480 crop from the approved running preview. The x64 Release spectrum, now-playing and wedge geometry tests passed. The geometry test checks adjacent paths at maximum oval stretch for quiet, single-peak, seam-pair and all-peak inputs at scene heights of 700 and 2160 DIPs. At 79 points across each base it checks fill membership 0.025 DIP to either side of the calculated edge.
+[Source checkpoint](https://github.com/tejas-adg/Afterglow/commit/0d7edebdd7d28b1e3d644c6694ed719d714807fc)
