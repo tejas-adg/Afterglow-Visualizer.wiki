@@ -24,3 +24,15 @@ The stock white title bar is gone. A pink Newsreader Italic wordmark sits clear 
 The current checkpoint is source-only. **Wait until distribution to pay for signing.** When we’re ready to ship, set up [Microsoft Azure Artifact Signing Basic](https://learn.microsoft.com/en-us/azure/artifact-signing/quickstart) with a verified **Public Trust** profile. Review the certificate subject, sign and timestamp the final Release EXE, verify the signature, and test that exact file with Smart App Control enabled before uploading it.
 
 [Back to the first checkpoint](Home) · [Build instructions](https://github.com/tejas-adg/Afterglow#readme-ov-file)
+
+## The ring can read the room
+
+The current [main-branch preview](https://github.com/tejas-adg/Afterglow/commit/db10ef1d61d5d9a4efb189a72e145ece6a9114d8) gives the title bar a pale-gold Newsreader wordmark and a quiet Manrope label. Double-click either word to open the repository. The window controls stay transparent, and the footer ends with System Audio.
+
+A steady line over Hertz now displays the title the active media player publishes to Windows. It changed across two live track switches, cleared on pause, and returned on resume. It does not try to identify songs from the audio signal. The frequency labels take about 30% longer to settle, with the same 75% neighbor pull and no change to the pink rim.
+
+![Live 4K Afterglow window with the updated title bar and active ring](https://github.com/user-attachments/assets/a0adf61a-827c-4417-ba35-14b08f7a1323)
+
+![Detail of the live media title above the Hertz legend](https://github.com/user-attachments/assets/c8f0aaf1-22a5-443f-a03c-67222e437faf)
+
+*Both frames are from the running Windows preview, with local details masked. These are main-branch changes, not a new release.*
